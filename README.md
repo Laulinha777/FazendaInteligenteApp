@@ -26,7 +26,7 @@ https://flutter.dev
 
 3.  Abra no VS Code
 
-4. Rode:
+4. Rode (para instalar as dependências do Flutter):
 flutter pub get
 
 5. Depois:
